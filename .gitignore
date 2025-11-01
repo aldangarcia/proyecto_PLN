@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+
+# Datos crudos y procesados
+raw/
+processed/
+
+# Archivos de sistema
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
